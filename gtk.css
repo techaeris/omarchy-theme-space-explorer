@@ -1,0 +1,55 @@
+/* Space Explorer — GTK 3 & GTK 4 Deep Cosmic Void & Cherenkov Cyan Palette */
+@define-color background #0b0e14;
+@define-color surface #10151f;
+@define-color raised_surface #141923;
+@define-color hull_slate #1e293b;
+@define-color foreground #e2e8f0;
+@define-color hull_silver #cbd5e1;
+@define-color muted_text #94a3b8;
+@define-color telemetry_slate #64748b;
+@define-color cherenkov_cyan #4cc9f0;
+@define-color bright_aurora #72efdd;
+@define-color orbital_indigo #1e3a5f;
+@define-color ion_teal #2ec4b6;
+@define-color starlight_cobalt #3a86ff;
+@define-color nebula_violet #9b5de5;
+@define-color solar_amber #f77f00;
+@define-color event_crimson #e63946;
+@define-color zenith_white #f8fafc;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @background;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @surface;
+@define-color sidebar_fg_color @foreground;
+@define-color headerbar_bg_color @surface;
+@define-color headerbar_fg_color @foreground;
+@define-color headerbar_border_color alpha(@hull_silver, 0.16);
+@define-color card_bg_color @raised_surface;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @surface;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @surface;
+@define-color dialog_fg_color @foreground;
+
+@define-color accent_bg_color @cherenkov_cyan;
+@define-color accent_fg_color @background;
+@define-color accent_color @cherenkov_cyan;
+@define-color destructive_bg_color @event_crimson;
+@define-color destructive_fg_color @zenith_white;
+@define-color success_bg_color @ion_teal;
+@define-color success_fg_color @background;
+@define-color warning_bg_color @solar_amber;
+@define-color warning_fg_color @background;
+@define-color error_bg_color @event_crimson;
+@define-color error_fg_color @zenith_white;
+
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @background;
+@define-color theme_selected_bg_color @orbital_indigo;
+@define-color theme_selected_fg_color @zenith_white;
+@define-color insensitive_fg_color @telemetry_slate;
+@define-color borders alpha(@hull_silver, 0.18);

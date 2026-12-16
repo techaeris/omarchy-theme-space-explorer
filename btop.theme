@@ -1,0 +1,95 @@
+# Space Explorer — Deep Cosmic Void & Cherenkov Cyan btop theme
+
+# Main background
+theme[main_bg]="#0b0e14"
+
+# Main text color
+theme[main_fg]="#e2e8f0"
+
+# Title color for boxes
+theme[title]="#f8fafc"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#4cc9f0"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#1e3a5f"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#72efdd"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#64748b"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#cbd5e1"
+
+# Background color of the percentage meters
+theme[meter_bg]="#1e293b"
+
+# Misc colors for processes box
+theme[proc_misc]="#94a3b8"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#4cc9f0"
+theme[mem_box]="#2ec4b6"
+theme[net_box]="#9b5de5"
+theme[proc_box]="#3a86ff"
+
+# Box divider line and small boxes line color
+theme[div_line]="#1e293b"
+
+# Temperature graph color (Ion Teal -> Solar Amber -> Event-Horizon Crimson)
+theme[temp_start]="#2ec4b6"
+theme[temp_mid]="#f77f00"
+theme[temp_end]="#e63946"
+
+# CPU graph colors (Cherenkov Cyan -> Starlight Cobalt -> Nebula Violet)
+theme[cpu_start]="#4cc9f0"
+theme[cpu_mid]="#3a86ff"
+theme[cpu_end]="#9b5de5"
+
+# Mem/Disk free meter
+theme[free_start]="#9b5de5"
+theme[free_mid]="#3a86ff"
+theme[free_end]="#4cc9f0"
+
+# Mem/Disk cached meter
+theme[cached_start]="#3a86ff"
+theme[cached_mid]="#4cc9f0"
+theme[cached_end]="#72efdd"
+
+# Mem/Disk available meter
+theme[available_start]="#ffbe0b"
+theme[available_mid]="#f77f00"
+theme[available_end]="#e63946"
+
+# Mem/Disk used meter (Ion Teal -> Cherenkov Cyan -> Starlight Cobalt)
+theme[used_start]="#2ec4b6"
+theme[used_mid]="#4cc9f0"
+theme[used_end]="#3a86ff"
+
+# Download graph colors (Solar Gold -> Solar Amber -> Crimson)
+theme[download_start]="#ffbe0b"
+theme[download_mid]="#f77f00"
+theme[download_end]="#e63946"
+
+# Upload graph colors (Ion Teal -> Cherenkov Cyan -> Cobalt)
+theme[upload_start]="#2ec4b6"
+theme[upload_mid]="#4cc9f0"
+theme[upload_end]="#3a86ff"
+
+# Process box color gradient
+theme[process_start]="#4cc9f0"
+theme[process_mid]="#3a86ff"
+theme[process_end]="#9b5de5"
+
+# Graph gradient colors
+theme[gradient_color_0]="#0b0e14"
+theme[gradient_color_1]="#141923"
+theme[gradient_color_2]="#1e3a5f"
+theme[gradient_color_3]="#64748b"
+theme[gradient_color_4]="#94a3b8"
+theme[gradient_color_5]="#cbd5e1"
+theme[gradient_color_6]="#e2e8f0"
+theme[gradient_color_7]="#f8fafc"

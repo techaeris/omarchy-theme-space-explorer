@@ -1,0 +1,21 @@
+# Space Explorer — Custom Strata File Manager Palette
+# Note: Strata already follows Omarchy Quattro live via ~/.config/strata/settings.toml (mode = "omarchy").
+# This standalone palette registers "Space Explorer" directly in Strata's Your Themes library as well.
+
+[[themes]]
+id = "space-explorer"
+name = "Space Explorer"
+background = "#0b0e14"
+surface = "#141923"
+text = "#e2e8f0"
+accent = "#4cc9f0"
+danger = "#e63946"
+muted = "#10151f"
+highlight = "#1e3a5f"
+border = "#94a3b8"
+dim_text = "#64748b"
+syntax_keyword = "#9b5de5"
+syntax_string = "#2ec4b6"
+syntax_constant = "#f77f00"
+syntax_type = "#4cc9f0"
+syntax_preprocessor = "#3a86ff"

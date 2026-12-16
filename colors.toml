@@ -1,0 +1,64 @@
+# Space Explorer — Omarchy 4.6 Theme Palette
+# Inspired by Dogan Ural's "Latent Space Explorer" panoramic series
+# Primary: Deep Cosmic Void & Hull Slate | Accents: Cherenkov Cyan, Starlight Cobalt, Ion Teal, Event-Horizon Crimson
+
+mode = "dark"
+
+# Core Accents & Surfaces
+accent = "#4cc9f0"
+cursor = "#4cc9f0"
+selection = "#1e3a5f"
+selection_background = "#1e3a5f"
+selection_foreground = "#f8fafc"
+muted = "#64748b"
+
+# Backgrounds (Deep Cosmic Void & Machined Hull Slate)
+background = "#0b0e14"
+dark_background = "#10151f"
+darker_background = "#07090d"
+lighter_background = "#141923"
+
+# Foregrounds (Starlight Silver & Zenith White)
+foreground = "#e2e8f0"
+dark_foreground = "#94a3b8"
+light_foreground = "#cbd5e1"
+bright_foreground = "#f8fafc"
+
+# Hyprland & Shell Active/Inactive Border Gradients (Cherenkov Cyan -> Starlight Cobalt -> Nebula Violet)
+hyprland_active_border = "rgba(4cc9f0ee) rgba(3a86ffee) rgba(9b5de5ee) 45deg"
+hyprland_inactive_border = "rgba(1e293bcc)"
+
+# Semantic Colors (Omarchy 4.6 Native Templates)
+red = "#e63946"
+green = "#2ec4b6"
+yellow = "#f77f00"
+orange = "#f77f00"
+blue = "#3a86ff"
+magenta = "#9b5de5"
+cyan = "#4cc9f0"
+brown = "#b45309"
+
+bright_red = "#ff5a67"
+bright_green = "#48cae4"
+bright_yellow = "#ffbe0b"
+bright_blue = "#60a5fa"
+bright_magenta = "#c084fc"
+bright_cyan = "#72efdd"
+
+# Standard 16-Color ANSI Palette
+color0 = "#0b0e14"
+color1 = "#e63946"
+color2 = "#2ec4b6"
+color3 = "#f77f00"
+color4 = "#3a86ff"
+color5 = "#9b5de5"
+color6 = "#4cc9f0"
+color7 = "#cbd5e1"
+color8 = "#1e293b"
+color9 = "#ff5a67"
+color10 = "#48cae4"
+color11 = "#ffbe0b"
+color12 = "#60a5fa"
+color13 = "#c084fc"
+color14 = "#72efdd"
+color15 = "#f8fafc"
