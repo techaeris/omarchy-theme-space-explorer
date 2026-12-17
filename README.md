@@ -28,15 +28,16 @@ omarchy-theme-install https://github.com/techaeris/omarchy-theme-space-explorer
 
 **Space Explorer** brings the deep cosmic void, Cherenkov radiation glow, and machined starship observatory instrumentation of **Dogan Ural's** *Latent Space Explorer* panoramic series to **Omarchy 4.6+**. Every color in [`colors.toml`](colors.toml) is validated to WCAG AA/AAA contrast standards via `omarchy agent look theme`—anchoring the desktop in Deep Cosmic Void (`#0b0e14`), machined Hull Slate (`#141923`), Starlight Silver (`#e2e8f0`), Cherenkov Cyan (`#4cc9f0`), Orbital Indigo selections (`#1e3a5f`), Ion Teal (`#2ec4b6`), Solar Amber (`#f77f00`), Starlight Cobalt (`#3a86ff`), Nebula Violet (`#9b5de5`), and Event-Horizon Crimson (`#e63946`).
 
-Built natively on Omarchy 4.6's `colors.toml` template engine—shipping **zero `.lua` or terminal config overrides**—so `omarchy-theme-install` applies cleanly without dropped files.
+Built natively on Omarchy 4.6's `colors.toml` template engine—shipping **zero `.lua` or terminal config overrides**—so both `omarchy-theme-install` and `./install.sh` apply cleanly without dropped files.
 
 ### What Is Themed
 
 - **Omarchy 4.6 Native Palette ([`colors.toml`](colors.toml)):** Drives Hyprland `45deg` active border gradients (`Cherenkov Cyan → Starlight Cobalt → Nebula Violet`), inactive borders, **Ghostty**, **Alacritty**, **Foot**, **Kitty**, **Neovim**, **Helix**, **VS Code**, **Qt**, **Obsidian**, **fcitx5**, and RGB keyboard backlighting directly via Omarchy's template system.
 - **Omarchy 4.6 Shell ([`shell.toml`](shell.toml)):** Skins the top bar, app launcher, Omarchy menu, notifications, OSD, polkit dialogs, carousel background switcher, and lockscreen with Deep Cosmic Void surfaces, Hull Silver borders, Orbital Indigo selections, and Cherenkov Cyan focus rings.
 - **System Monitors, Browsers & Icons ([`btop.theme`](btop.theme), [`chromium.theme`](chromium.theme), [`icons.theme`](icons.theme)):** Dedicated Deep Cosmic Void & Cherenkov Cyan telemetry graphs for `btop`, matching Chromium/Helium browser chrome (`11,14,20`), and `Yaru-blue` icon tinting.
-- **GTK 3 & GTK 4 ([`gtk.css`](gtk.css)):** Cohesive Deep Cosmic Void backgrounds, raised Hull Slate cards, Orbital Indigo selections, and Cherenkov Cyan accents across GTK dialogs and applications.
+- **GTK 3 & GTK 4 ([`gtk.css`](gtk.css) + optional sync hook):** Cohesive Deep Cosmic Void backgrounds, raised Hull Slate cards, Orbital Indigo selections, and Cherenkov Cyan accents across GTK dialogs and applications.
 - **File Managers (Strata & Flea):** Live **Omarchy Quattro** theme sync out of the box for both **Strata** and **Flea**, plus a standalone [`strata.toml`](strata.toml) custom palette for Strata's theme library.
+- **2 Optional Lockscreen Explorer Presets ([`lock-designs/SpaceExplorerHUD.qml`](lock-designs/SpaceExplorerHUD.qml) & [`lock-designs/SpaceExplorerEditorial.qml`](lock-designs/SpaceExplorerEditorial.qml)):** A **Centered Orbital HUD** tailored for the 4-pane Observatory Viewports and an **Asymmetric Bottom-Left Telemetry** layout crafted for the 14 Featured Hero Cards.
 - **Optional Extras ([`cursors/Space-Explorer-Cyan/`](cursors/Space-Explorer-Cyan/) & [`fastfetch/`](fastfetch/)):** Dual multi-size XCursor (`24`, `32`, `48` px) + native SVG Hyprcursor (`*.hlc`) pack with an 8-frame rotating orbital telemetry ring spinner, plus a custom **Orbital Astrolabe** Fastfetch layout.
 
 ---
@@ -57,19 +58,29 @@ Built natively on Omarchy 4.6's `colors.toml` template engine—shipping **zero 
   <em>Ghostty + Fastfetch showcasing the Orbital Astrolabe ASCII emblem and Deep Cosmic Void palette</em>
 </div>
 
+<br />
+
+| Optional Lockscreen — Centered Orbital HUD (`SpaceExplorerHUD.qml`) | Optional Lockscreen — Asymmetric Telemetry (`SpaceExplorerEditorial.qml`) |
+| :---: | :---: |
+| ![Space Explorer HUD Lockscreen](assets/lockscreen-hud-preview.webp) | ![Space Explorer Editorial Lockscreen](assets/lockscreen-editorial-preview.webp) |
+
+<div align="center">
+  <em>Two optional <a href="#optional-lockscreens-lockscreen-explorer">Lockscreen Explorer presets</a>: Centered Orbital HUD over the Sector 01 Observatory Viewport &amp; Asymmetric Bottom-Left Telemetry over Panel 08 (Galactic Vortex)</em>
+</div>
+
 ### Wallpaper Previews
 
 | Sector 01 — 4-Pane Observatory Viewport | Sector 04 — 4-Pane Observatory Viewport |
 | :---: | :---: |
-| [![Sector 01 Observatory Viewport](assets/preview-viewport-01.webp)](backgrounds/space_explorer_viewport_01.webp) | [![Sector 04 Observatory Viewport](assets/preview-viewport-04.webp)](backgrounds/space_explorer_viewport_04.webp) |
+| [![Sector 01 Observatory Viewport](assets/preview-viewport-01.webp)](backgrounds/space_explorer_viewport_01.png) | [![Sector 04 Observatory Viewport](assets/preview-viewport-04.webp)](backgrounds/space_explorer_viewport_04.png) |
 
 | Sector 02 — Seamless Borderless Panorama | Sector 05 — Seamless Borderless Panorama |
 | :---: | :---: |
-| [![Sector 02 Seamless Panorama](assets/preview-panorama-02.webp)](backgrounds/space_explorer_panorama_02.webp) | [![Sector 05 Seamless Panorama](assets/preview-panorama-05.webp)](backgrounds/space_explorer_panorama_05.webp) |
+| [![Sector 02 Seamless Panorama](assets/preview-panorama-02.webp)](backgrounds/space_explorer_panorama_02.png) | [![Sector 05 Seamless Panorama](assets/preview-panorama-05.webp)](backgrounds/space_explorer_panorama_05.png) |
 
 | Panel 01 — Orbital Colonnade (Artwork Left) | Panel 08 — Galactic Vortex (Artwork Right) |
 | :---: | :---: |
-| [![Panel 01 Orbital Colonnade](assets/preview-panel-01.webp)](backgrounds/space_explorer_panel_01.webp) | [![Panel 08 Galactic Vortex](assets/preview-panel-08.webp)](backgrounds/space_explorer_panel_08.webp) |
+| [![Panel 01 Orbital Colonnade](assets/preview-panel-01.webp)](backgrounds/space_explorer_panel_01.png) | [![Panel 08 Galactic Vortex](assets/preview-panel-08.webp)](backgrounds/space_explorer_panel_08.png) |
 
 ---
 
@@ -110,46 +121,97 @@ Each viewport mounts all four sequential panoramic slices (`1 → 2 → 3 → 4`
 
 | File | Sector | Designation |
 | :--- | :---: | :--- |
-| [`space_explorer_viewport_01.webp`](backgrounds/space_explorer_viewport_01.webp) | `SECTOR 01` | **Orbital Colonnade** |
-| [`space_explorer_viewport_02.webp`](backgrounds/space_explorer_viewport_02.webp) | `SECTOR 02` | **Singularity Vortex** |
-| [`space_explorer_viewport_03.webp`](backgrounds/space_explorer_viewport_03.webp) | `SECTOR 03` | **Wormhole Horizon** |
-| [`space_explorer_viewport_04.webp`](backgrounds/space_explorer_viewport_04.webp) | `SECTOR 04` | **Galactic Spiral** |
-| [`space_explorer_viewport_05.webp`](backgrounds/space_explorer_viewport_05.webp) | `SECTOR 05` | **Relativistic Stream** |
-| [`space_explorer_viewport_06.webp`](backgrounds/space_explorer_viewport_06.webp) | `SECTOR 06` | **Accretion Funnel** |
-| [`space_explorer_viewport_07.webp`](backgrounds/space_explorer_viewport_07.webp) | `SECTOR 07` | **Singularity Beacon** |
+| [`space_explorer_viewport_01.png`](backgrounds/space_explorer_viewport_01.png) | `SECTOR 01` | **Orbital Colonnade** |
+| [`space_explorer_viewport_02.png`](backgrounds/space_explorer_viewport_02.png) | `SECTOR 02` | **Singularity Vortex** |
+| [`space_explorer_viewport_03.png`](backgrounds/space_explorer_viewport_03.png) | `SECTOR 03` | **Wormhole Horizon** |
+| [`space_explorer_viewport_04.png`](backgrounds/space_explorer_viewport_04.png) | `SECTOR 04` | **Galactic Spiral** |
+| [`space_explorer_viewport_05.png`](backgrounds/space_explorer_viewport_05.png) | `SECTOR 05` | **Relativistic Stream** |
+| [`space_explorer_viewport_06.png`](backgrounds/space_explorer_viewport_06.png) | `SECTOR 06` | **Accretion Funnel** |
+| [`space_explorer_viewport_07.png`](backgrounds/space_explorer_viewport_07.png) | `SECTOR 07` | **Singularity Beacon** |
 
 ### 7 × Seamless Borderless Panoramas
 Edge-to-edge stitched panoramas (`1 + 2 + 3 + 4`, zero internal dividers) scaled uncropped inside an outer dark-space telemetry frame:
 
 | File | Sector | Designation |
 | :--- | :---: | :--- |
-| [`space_explorer_panorama_01.webp`](backgrounds/space_explorer_panorama_01.webp) | `SECTOR 01` | **Orbital Colonnade** |
-| [`space_explorer_panorama_02.webp`](backgrounds/space_explorer_panorama_02.webp) | `SECTOR 02` | **Singularity Vortex** |
-| [`space_explorer_panorama_03.webp`](backgrounds/space_explorer_panorama_03.webp) | `SECTOR 03` | **Wormhole Horizon** |
-| [`space_explorer_panorama_04.webp`](backgrounds/space_explorer_panorama_04.webp) | `SECTOR 04` | **Galactic Spiral** |
-| [`space_explorer_panorama_05.webp`](backgrounds/space_explorer_panorama_05.webp) | `SECTOR 05` | **Relativistic Stream** |
-| [`space_explorer_panorama_06.webp`](backgrounds/space_explorer_panorama_06.webp) | `SECTOR 06` | **Accretion Funnel** |
-| [`space_explorer_panorama_07.webp`](backgrounds/space_explorer_panorama_07.webp) | `SECTOR 07` | **Singularity Beacon** |
+| [`space_explorer_panorama_01.png`](backgrounds/space_explorer_panorama_01.png) | `SECTOR 01` | **Orbital Colonnade** |
+| [`space_explorer_panorama_02.png`](backgrounds/space_explorer_panorama_02.png) | `SECTOR 02` | **Singularity Vortex** |
+| [`space_explorer_panorama_03.png`](backgrounds/space_explorer_panorama_03.png) | `SECTOR 03` | **Wormhole Horizon** |
+| [`space_explorer_panorama_04.png`](backgrounds/space_explorer_panorama_04.png) | `SECTOR 04` | **Galactic Spiral** |
+| [`space_explorer_panorama_05.png`](backgrounds/space_explorer_panorama_05.png) | `SECTOR 05` | **Relativistic Stream** |
+| [`space_explorer_panorama_06.png`](backgrounds/space_explorer_panorama_06.png) | `SECTOR 06` | **Accretion Funnel** |
+| [`space_explorer_panorama_07.png`](backgrounds/space_explorer_panorama_07.png) | `SECTOR 07` | **Singularity Beacon** |
 
 ### 14 × Asymmetric Featured Hero Cards
 Two curated vertical slices per sector rendered uncropped in a Cherenkov Cyan (`#4cc9f0`) & Hull Silver (`#94a3b8`) corner-bracket telemetry frame, alternating **Artwork Left / Typography Right** (odd) and **Artwork Right / Typography Left** (even):
 
 | File | Sector / Panel | Plate Title | Layout |
 | :--- | :---: | :--- | :--- |
-| [`space_explorer_panel_01.webp`](backgrounds/space_explorer_panel_01.webp) | `SECTOR 01 // PANEL 02` | **Orbital Colonnade** | Artwork Left · Typography Right |
-| [`space_explorer_panel_02.webp`](backgrounds/space_explorer_panel_02.webp) | `SECTOR 01 // PANEL 01` | **Ring Ascension** | Artwork Right · Typography Left |
-| [`space_explorer_panel_03.webp`](backgrounds/space_explorer_panel_03.webp) | `SECTOR 02 // PANEL 01` | **Event Horizon** | Artwork Left · Typography Right |
-| [`space_explorer_panel_04.webp`](backgrounds/space_explorer_panel_04.webp) | `SECTOR 02 // PANEL 03` | **Gravity Well** | Artwork Right · Typography Left |
-| [`space_explorer_panel_05.webp`](backgrounds/space_explorer_panel_05.webp) | `SECTOR 03 // PANEL 01` | **Accretion Plane** | Artwork Left · Typography Right |
-| [`space_explorer_panel_06.webp`](backgrounds/space_explorer_panel_06.webp) | `SECTOR 03 // PANEL 03` | **Wormhole Arc** | Artwork Right · Typography Left |
-| [`space_explorer_panel_07.webp`](backgrounds/space_explorer_panel_07.webp) | `SECTOR 04 // PANEL 01` | **Alpine Observatory** | Artwork Left · Typography Right |
-| [`space_explorer_panel_08.webp`](backgrounds/space_explorer_panel_08.webp) | `SECTOR 04 // PANEL 02` | **Galactic Vortex** | Artwork Right · Typography Left |
-| [`space_explorer_panel_09.webp`](backgrounds/space_explorer_panel_09.webp) | `SECTOR 05 // PANEL 02` | **Photon Crest** | Artwork Left · Typography Right |
-| [`space_explorer_panel_10.webp`](backgrounds/space_explorer_panel_10.webp) | `SECTOR 05 // PANEL 03` | **Plasma River** | Artwork Right · Typography Left |
-| [`space_explorer_panel_11.webp`](backgrounds/space_explorer_panel_11.webp) | `SECTOR 06 // PANEL 01` | **Starlight Cascade** | Artwork Left · Typography Right |
-| [`space_explorer_panel_12.webp`](backgrounds/space_explorer_panel_12.webp) | `SECTOR 06 // PANEL 04` | **Orbital Crest** | Artwork Right · Typography Left |
-| [`space_explorer_panel_13.webp`](backgrounds/space_explorer_panel_13.webp) | `SECTOR 07 // PANEL 02` | **Warp Corridor** | Artwork Left · Typography Right |
-| [`space_explorer_panel_14.webp`](backgrounds/space_explorer_panel_14.webp) | `SECTOR 07 // PANEL 03` | **Singularity Beacon** | Artwork Right · Typography Left |
+| [`space_explorer_panel_01.png`](backgrounds/space_explorer_panel_01.png) | `SECTOR 01 // PANEL 02` | **Orbital Colonnade** | Artwork Left · Typography Right |
+| [`space_explorer_panel_02.png`](backgrounds/space_explorer_panel_02.png) | `SECTOR 01 // PANEL 01` | **Ring Ascension** | Artwork Right · Typography Left |
+| [`space_explorer_panel_03.png`](backgrounds/space_explorer_panel_03.png) | `SECTOR 02 // PANEL 01` | **Event Horizon** | Artwork Left · Typography Right |
+| [`space_explorer_panel_04.png`](backgrounds/space_explorer_panel_04.png) | `SECTOR 02 // PANEL 03` | **Gravity Well** | Artwork Right · Typography Left |
+| [`space_explorer_panel_05.png`](backgrounds/space_explorer_panel_05.png) | `SECTOR 03 // PANEL 01` | **Accretion Plane** | Artwork Left · Typography Right |
+| [`space_explorer_panel_06.png`](backgrounds/space_explorer_panel_06.png) | `SECTOR 03 // PANEL 03` | **Wormhole Arc** | Artwork Right · Typography Left |
+| [`space_explorer_panel_07.png`](backgrounds/space_explorer_panel_07.png) | `SECTOR 04 // PANEL 01` | **Alpine Observatory** | Artwork Left · Typography Right |
+| [`space_explorer_panel_08.png`](backgrounds/space_explorer_panel_08.png) | `SECTOR 04 // PANEL 02` | **Galactic Vortex** | Artwork Right · Typography Left |
+| [`space_explorer_panel_09.png`](backgrounds/space_explorer_panel_09.png) | `SECTOR 05 // PANEL 02` | **Photon Crest** | Artwork Left · Typography Right |
+| [`space_explorer_panel_10.png`](backgrounds/space_explorer_panel_10.png) | `SECTOR 05 // PANEL 03` | **Plasma River** | Artwork Right · Typography Left |
+| [`space_explorer_panel_11.png`](backgrounds/space_explorer_panel_11.png) | `SECTOR 06 // PANEL 01` | **Starlight Cascade** | Artwork Left · Typography Right |
+| [`space_explorer_panel_12.png`](backgrounds/space_explorer_panel_12.png) | `SECTOR 06 // PANEL 04` | **Orbital Crest** | Artwork Right · Typography Left |
+| [`space_explorer_panel_13.png`](backgrounds/space_explorer_panel_13.png) | `SECTOR 07 // PANEL 02` | **Warp Corridor** | Artwork Left · Typography Right |
+| [`space_explorer_panel_14.png`](backgrounds/space_explorer_panel_14.png) | `SECTOR 07 // PANEL 03` | **Singularity Beacon** | Artwork Right · Typography Left |
+
+---
+
+## Multi-Monitor & Ultrawide Auto-Adaptation
+
+All 28 source wallpapers are mastered at `2880×1800` (16:10) with pure Deep Cosmic Void (`#0b0e14`) outer margins so 16:10 displays render natively with zero modification. When paired with external **16:9**, **21:9**, **32:9** ultrawide, or rotated portrait displays, [`scripts/adapt-wallpapers.sh`](scripts/adapt-wallpapers.sh) automatically extends the cosmic frame without cropping or stretching:
+
+- **Dynamic Output Detection:** Queries every active output via `hyprctl monitors -j` (accounting for resolution and rotation `transform`)—no hardcoded display names required.
+- **Native Displays Untouched:** Any monitor matching the wallpaper's native aspect ratio keeps the original file directly.
+- **Seamless Borderless Edge Blending:** Generates and caches exact target-resolution canvases in `~/.cache/omarchy-bg-adapted/` extending the outer `#0b0e14` edges smoothly with zero seams.
+- **Daemon & Hotplug Support:** Integrates with Omarchy 4.6+ (`omarchy-shell`), `swww`, `hyprpaper`, and `swaybg`, wired into Omarchy theme/wallpaper hooks (`hooks/theme-set` and `hooks/bg-next`) by `./install.sh`:
+
+```bash
+# Adapt once for currently connected displays
+omarchy-adapt-wallpapers
+
+# Watch Hyprland IPC (.socket2.sock) for monitor hotplug events
+omarchy-adapt-wallpapers --watch
+```
+
+*(Requires `hyprctl`, `jq`, and ImageMagick `magick`; optional `socat` or `python3` for `--watch`.)*
+
+---
+
+## Optional Lockscreens (Lockscreen Explorer)
+
+Two optional custom lockscreen presets for Omarchy's **Lockscreen Explorer** plugin (`io.github.sirjul1337.lock-explorer`) are bundled in [`lock-designs/`](lock-designs/):
+
+| Variant | File | Lockscreen Explorer ID | Best Paired With |
+| :--- | :--- | :--- | :--- |
+| **Space Explorer HUD** *(Centered Orbital HUD)* | [`lock-designs/SpaceExplorerHUD.qml`](lock-designs/SpaceExplorerHUD.qml) | `my-spaceexplorerhud` | 4-Pane Observatory Viewports & Seamless Panoramas |
+| **Space Explorer Editorial** *(Asymmetric Bottom-Left Telemetry)* | [`lock-designs/SpaceExplorerEditorial.qml`](lock-designs/SpaceExplorerEditorial.qml) | `my-spaceexplorereditorial` | 14 Asymmetric Featured Hero Cards |
+
+### Installing the Optional Lockscreens
+
+```bash
+# 1. Copy one or both presets into Lockscreen Explorer's custom designs directory
+mkdir -p ~/.config/omarchy/lock-designs
+cp lock-designs/SpaceExplorerHUD.qml lock-designs/SpaceExplorerEditorial.qml ~/.config/omarchy/lock-designs/
+
+# 2. Rescan custom designs in Lockscreen Explorer
+omarchy-shell lock rescanDesigns
+
+# 3. Activate your preferred variant
+omarchy-shell lock setDesign my-spaceexplorerhud         # Centered Orbital HUD
+omarchy-shell lock setDesign my-spaceexplorereditorial   # Asymmetric Bottom-Left Telemetry
+
+# Optional: preview either variant without locking (press Esc to close)
+omarchy-shell lock previewDesign my-spaceexplorerhud
+omarchy-shell lock previewDesign my-spaceexplorereditorial
+```
 
 ---
 
@@ -196,13 +258,22 @@ omarchy branding about ~/.config/fastfetch/orbital-astrolabe.txt
 
 ## Installation
 
-### Native Omarchy 4.6+ One-Line Install
+### Option 1: Native Omarchy 4.6+ One-Line Install
 
 ```bash
 omarchy-theme-install https://github.com/techaeris/omarchy-theme-space-explorer
 ```
 
 *(Because this theme uses Omarchy 4.6's native `colors.toml` template engine with zero `.lua` or terminal overrides, `omarchy-theme-install` installs the complete palette, shell styling, `btop.theme`, `chromium.theme`, `icons.theme`, and all 28 wallpapers cleanly out of the box.)*
+
+### Option 2: Full Installer Script (Adds Multi-Monitor Auto-Adaptation Hooks, GTK 3/4 Sync & Strata Palette)
+
+```bash
+git clone https://github.com/techaeris/omarchy-theme-space-explorer.git
+cd omarchy-theme-space-explorer
+./install.sh
+omarchy-theme-set space-explorer
+```
 
 ### Cycling Wallpapers
 
@@ -211,22 +282,14 @@ omarchy-theme-install https://github.com/techaeris/omarchy-theme-space-explorer
 
 ---
 
-## Optional Companion Extras
-
-To keep this theme repository 100% code-free and compliant with Omarchy's community registry, optional scripts, hooks, and Lockscreen Explorer QML presets live in the companion repository: **[`techaeris/omarchy-theme-extras/space-explorer`](https://github.com/techaeris/omarchy-theme-extras/tree/main/space-explorer)**.
-
-There you'll find the optional **Lockscreen Explorer** designs (`SpaceExplorerHUD.qml`, `SpaceExplorerEditorial.qml`), multi-monitor wallpaper adaptation script (`adapt-wallpapers.sh`), GTK 3/4 sync & auto-cursor hooks, cursor build script, and manual setup instructions.
-
----
-
 ## Artwork Attribution & Credits
 
-- **Latent Space Explorer Panoramic Series (28 Wallpapers):** All 7 panoramic 4-panel sets featured across the 4-Pane Observatory Viewports (`space_explorer_viewport_01–07.webp`), Seamless Borderless Panoramas (`space_explorer_panorama_01–07.webp`), and Asymmetric Featured Hero Cards (`space_explorer_panel_01–14.webp`) are inspired by and showcase the original *Latent Space Explorer* artwork of **Dogan Ural** ([`@doganuraldesign`](https://x.com/doganuraldesign)). Every wallpaper was framed at `2880×1800` with 0% cropping so 100% of the artwork remains intact. Please follow and support Dogan Ural's incredible work on X: **[https://x.com/doganuraldesign](https://x.com/doganuraldesign)**
-- **Theme Engineering, Observatory Framing & Extras (`built by TECHAERIS`):** All theme configuration files, color palette definitions, wallpaper observatory bezels/telemetry typography, `Space-Explorer-Cyan` cursors, Fastfetch Orbital Astrolabe art, and repository branding (`assets/space-explorer-banner.png` & `assets/space-explorer-crest.png`) were crafted by **Techaeris (Alex Hernandez)**.
+- **Latent Space Explorer Panoramic Series (28 Wallpapers):** All 7 panoramic 4-panel sets featured across the 4-Pane Observatory Viewports (`space_explorer_viewport_01–07.png`), Seamless Borderless Panoramas (`space_explorer_panorama_01–07.png`), and Asymmetric Featured Hero Cards (`space_explorer_panel_01–14.png`) are inspired by and showcase the original *Latent Space Explorer* artwork of **Dogan Ural** ([`@doganuraldesign`](https://x.com/doganuraldesign)). Every wallpaper was framed at `2880×1800` (`400 DPI`) with 0% cropping so 100% of the artwork remains intact. Please follow and support Dogan Ural's incredible work on X: **[https://x.com/doganuraldesign](https://x.com/doganuraldesign)**
+- **Theme Engineering, Observatory Framing & Extras (`built by TECHAERIS`):** All theme configuration files, color palette definitions, wallpaper observatory bezels/telemetry typography, multi-monitor adaptation scripts & hooks, Lockscreen Explorer QML designs, `Space-Explorer-Cyan` cursors, Fastfetch Orbital Astrolabe art, and repository branding (`assets/space-explorer-banner.png` & `assets/space-explorer-crest.png`) were crafted by **Techaeris (Alex Hernandez)**.
 
 ---
 
 ## License
 
-- **Theme & Bundled Assets ([MIT License](LICENSE)):** All theme configuration files, color palette definitions, TOML/CSS stylesheets, `Space-Explorer-Cyan` cursors (`cursors/Space-Explorer-Cyan/`), and `fastfetch` art (`fastfetch/`) are released under the **MIT License** ([`LICENSE`](LICENSE)).
+- **Theme & Bundled Assets ([MIT License](LICENSE)):** All theme configuration files, color palette definitions, TOML/CSS stylesheets, hooks, scripts, Lockscreen Explorer QML layouts (`lock-designs/`), `Space-Explorer-Cyan` cursors (`cursors/Space-Explorer-Cyan/`), and `fastfetch` art (`fastfetch/`) are released under the **MIT License** ([`LICENSE`](LICENSE)).
 - **Wallpaper Attribution:** Wallpaper compositions featuring or inspired by the *Latent Space Explorer* illustrations of **Dogan Ural** ([`@doganuraldesign`](https://x.com/doganuraldesign)) are included for personal desktop customization with full artist credit alongside `built by TECHAERIS`. All rights to the original *Latent Space Explorer* illustrations belong exclusively to **Dogan Ural**.
