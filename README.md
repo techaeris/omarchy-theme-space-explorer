@@ -211,6 +211,14 @@ omarchy-theme-install https://github.com/techaeris/omarchy-theme-space-explorer
 
 ---
 
+## Optional Companion Extras
+
+To keep this theme repository 100% code-free and compliant with Omarchy's community registry, optional scripts, hooks, and Lockscreen Explorer QML presets live in the companion repository: **[`techaeris/omarchy-theme-extras/space-explorer`](https://github.com/techaeris/omarchy-theme-extras/tree/main/space-explorer)**.
+
+There you'll find the optional **Lockscreen Explorer** designs (`SpaceExplorerHUD.qml`, `SpaceExplorerEditorial.qml`), multi-monitor wallpaper adaptation script (`adapt-wallpapers.sh`), GTK 3/4 sync & auto-cursor hooks, cursor build script, and manual setup instructions.
+
+---
+
 ## Artwork Attribution & Credits
 
 - **Latent Space Explorer Panoramic Series (28 Wallpapers):** All 7 panoramic 4-panel sets featured across the 4-Pane Observatory Viewports (`space_explorer_viewport_01–07.webp`), Seamless Borderless Panoramas (`space_explorer_panorama_01–07.webp`), and Asymmetric Featured Hero Cards (`space_explorer_panel_01–14.webp`) are inspired by and showcase the original *Latent Space Explorer* artwork of **Dogan Ural** ([`@doganuraldesign`](https://x.com/doganuraldesign)). Every wallpaper was framed at `2880×1800` with 0% cropping so 100% of the artwork remains intact. Please follow and support Dogan Ural's incredible work on X: **[https://x.com/doganuraldesign](https://x.com/doganuraldesign)**
