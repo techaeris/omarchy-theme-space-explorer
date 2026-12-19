@@ -1,0 +1,406 @@
+/**
+ * @name Space Explorer
+ * @description Deep cosmic void, hull slate, and Cherenkov cyan Discord theme matching the Space Explorer Omarchy theme.
+ * @author Techaeris
+ * @version 1.0.0
+ * @source https://github.com/techaeris/omarchy-theme-space-explorer
+ * @website https://techaeris.com/omarchy-themes-github/
+ */
+
+/* ============================================================================
+ * Space Explorer — Self-Contained Omarchy Theme for Vencord / Vesktop / BetterDiscord
+ * Palette Source: colors.toml & shell.toml (Mode: Dark)
+ * ============================================================================ */
+
+:root,
+.theme-dark,
+.theme-light,
+.visual-refresh,
+.visual-refresh.theme-dark,
+.visual-refresh.theme-light {
+  color-scheme: dark;
+
+  /* ── Omarchy Palette Reference Tokens ──────────────────────────────────── */
+  --omarchy-bg-primary: #0b0e14;
+  --omarchy-bg-secondary: #10151f;
+  --omarchy-bg-tertiary: #07090d;
+  --omarchy-bg-floating: #1e293b;
+  --omarchy-bg-selection: #1e3a5f;
+
+  --omarchy-text-normal: #cbd5e1;
+  --omarchy-text-bright: #f8fafc;
+  --omarchy-text-muted: #64748b;
+  --omarchy-text-channels: #94a3b8;
+
+  --omarchy-accent: #4cc9f0;
+  --omarchy-accent-hover: #65d1f2;
+  --omarchy-accent-active: #40a9ca;
+  --omarchy-accent-secondary: #72efdd;
+  --omarchy-accent-text: #07090d;
+
+  --omarchy-positive: #2ec4b6;
+  --omarchy-warning: #f77f00;
+  --omarchy-danger: #e63946;
+
+  --omarchy-ansi-blue: #3a86ff;
+  --omarchy-ansi-magenta: #9b5de5;
+  --omarchy-ansi-cyan: #4cc9f0;
+
+  --omarchy-border-subtle: rgba(248, 250, 252, 0.08);
+  --omarchy-border-normal: rgba(248, 250, 252, 0.14);
+  --omarchy-border-strong: rgba(248, 250, 252, 0.24);
+
+  /* ── Surfaces & Backgrounds (Classic + Visual Refresh) ─────────────────── */
+  --background-primary: #0b0e14;
+  --bg-base-primary: #0b0e14;
+  --background-base-low: #0b0e14;
+  --chat-background-default: #0b0e14;
+  --bg-overlay-chat: #0b0e14;
+  --bg-overlay-home: #0b0e14;
+  --home-background: #0b0e14;
+
+  --background-secondary: #10151f;
+  --background-secondary-alt: #10151f;
+  --bg-base-secondary: #10151f;
+  --background-base-lower: #10151f;
+  --bg-overlay-2: #10151f;
+  --bg-overlay-app-frame: #10151f;
+
+  --background-tertiary: #07090d;
+  --bg-base-tertiary: #07090d;
+  --background-base-lowest: #07090d;
+  --bg-overlay-3: #07090d;
+  --bg-mod-faint: rgba(30, 41, 59, 0.45);
+  --bg-mod-subtle: rgba(30, 41, 59, 0.65);
+  --bg-mod-normal: rgba(30, 41, 59, 0.85);
+  --bg-mod-strong: #1e293b;
+
+  --background-floating: #1e293b;
+  --bg-surface-raised: #1e293b;
+  --bg-surface-overlay: #1e293b;
+  --bg-overlay-floating: #1e293b;
+  --background-surface-high: #1e293b;
+  --background-surface-higher: #1e293b;
+  --background-surface-highest: #1e293b;
+  --background-nested-floating: #10151f;
+  --background-accent: #1e3a5f;
+
+  --modal-background: #1e293b;
+  --modal-footer-background: #10151f;
+  --card-primary-bg: #10151f;
+  --card-secondary-bg: #07090d;
+  --autocomplete-bg: #1e293b;
+
+  --channeltextarea-background: #07090d;
+  --input-background: #07090d;
+  --input-border: rgba(248, 250, 252, 0.14);
+  --search-popout-option-fade: linear-gradient(90deg, transparent, #1e293b 80%);
+  --search-popout-option-fade-hover: linear-gradient(90deg, transparent, #1e3a5f 80%);
+
+  /* ── Interactive Modifiers & Message Highlights ────────────────────────── */
+  --background-modifier-hover: rgba(248, 250, 252, 0.05);
+  --background-modifier-active: rgba(248, 250, 252, 0.1);
+  --background-modifier-selected: rgba(30, 58, 95, 0.85);
+  --background-modifier-accent: rgba(248, 250, 252, 0.08);
+
+  --background-message-hover: rgba(248, 250, 252, 0.035);
+  --background-mentioned: rgba(30, 58, 95, 0.55);
+  --background-mentioned-hover: rgba(30, 58, 95, 0.78);
+  --background-message-highlight: rgba(30, 58, 95, 0.55);
+  --background-message-highlight-hover: rgba(30, 58, 95, 0.78);
+  --background-message-automod: rgba(230, 57, 70, 0.12);
+  --background-message-automod-hover: rgba(230, 57, 70, 0.2);
+
+  /* ── Typography & Icons ────────────────────────────────────────────────── */
+  --text-normal: #cbd5e1;
+  --text-default: #cbd5e1;
+  --text-primary: #cbd5e1;
+
+  --header-primary: #f8fafc;
+  --text-strong: #f8fafc;
+
+  --header-secondary: #94a3b8;
+  --text-secondary: #94a3b8;
+
+  --text-muted: #64748b;
+  --text-tertiary: #64748b;
+  --channels-default: #94a3b8;
+  --channel-icon: #94a3b8;
+  --channel-text-area-placeholder: #64748b;
+  --textbox-markdown-syntax: #64748b;
+
+  --interactive-normal: #94a3b8;
+  --interactive-hover: #f8fafc;
+  --interactive-active: #f8fafc;
+  --interactive-muted: #64748b;
+
+  --icon-primary: #f8fafc;
+  --icon-secondary: #cbd5e1;
+  --icon-tertiary: #94a3b8;
+  --icon-muted: #64748b;
+
+  /* ── Brand Accent, Links & Mentions ────────────────────────────────────── */
+  --brand-experiment: #4cc9f0;
+  --brand-experiment-500: #4cc9f0;
+  --brand-experiment-560: #65d1f2;
+  --brand-experiment-600: #40a9ca;
+  --brand-500: #4cc9f0;
+  --brand-560: #65d1f2;
+  --brand-600: #40a9ca;
+  --brand-experiment-10a: rgba(76, 201, 240, 0.1);
+  --brand-experiment-15a: rgba(76, 201, 240, 0.15);
+  --brand-experiment-20a: rgba(76, 201, 240, 0.2);
+  --brand-experiment-25a: rgba(76, 201, 240, 0.25);
+  --brand-experiment-30a: rgba(76, 201, 240, 0.3);
+
+  --text-link: #4cc9f0;
+  --text-link-low-saturation: #72efdd;
+  --text-brand: #4cc9f0;
+  --control-brand-foreground: #4cc9f0;
+  --control-brand-foreground-new: #4cc9f0;
+  --focus-primary: #4cc9f0;
+
+  --mention-foreground: #4cc9f0;
+  --mention-background: rgba(76, 201, 240, 0.16);
+
+  --button-filled-brand-background: #4cc9f0;
+  --button-filled-brand-background-hover: #65d1f2;
+  --button-filled-brand-background-active: #40a9ca;
+  --button-filled-brand-text: #07090d;
+
+  --button-secondary-background: #1e293b;
+  --button-secondary-background-hover: #1e3a5f;
+  --button-secondary-background-active: #07090d;
+
+  /* ── Semantic Status Colors (Online / Idle / DND) ──────────────────────── */
+  --status-positive: #2ec4b6;
+  --status-positive-background: #2ec4b6;
+  --status-positive-text: #07090d;
+  --text-positive: #2ec4b6;
+  --info-positive-foreground: #2ec4b6;
+  --info-positive-background: rgba(46, 196, 182, 0.14);
+
+  --status-warning: #f77f00;
+  --status-warning-background: #f77f00;
+  --status-warning-text: #07090d;
+  --text-warning: #f77f00;
+  --info-warning-foreground: #f77f00;
+  --info-warning-background: rgba(247, 127, 0, 0.14);
+
+  --status-danger: #e63946;
+  --status-danger-background: #e63946;
+  --status-danger-text: #07090d;
+  --text-danger: #e63946;
+  --info-danger-foreground: #e63946;
+  --info-danger-background: rgba(230, 57, 70, 0.14);
+  --button-danger-background: #e63946;
+  --button-danger-background-hover: #c4303c;
+
+  /* ── Borders & Scrollbars ──────────────────────────────────────────────── */
+  --border-faint: rgba(248, 250, 252, 0.08);
+  --border-subtle: rgba(248, 250, 252, 0.08);
+  --border-normal: rgba(248, 250, 252, 0.14);
+  --border-strong: rgba(248, 250, 252, 0.24);
+
+  --scrollbar-thin-thumb: #1e293b;
+  --scrollbar-thin-track: transparent;
+  --scrollbar-auto-thumb: #1e293b;
+  --scrollbar-auto-track: #07090d;
+  --scrollbar-auto-scrollbar-color-thumb: #1e293b;
+  --scrollbar-auto-scrollbar-color-track: #07090d;
+}
+
+/* ============================================================================
+ * UI Polish — Scrollbars, Messages, Active Channel Pills, Code Blocks & Inputs
+ * ============================================================================ */
+
+/* Text Selection */
+::selection {
+  background-color: var(--omarchy-bg-selection);
+  color: var(--omarchy-text-bright);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--omarchy-bg-floating);
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--omarchy-accent);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+/* Message Hover & Mention Highlight */
+[class*="message_"]:hover {
+  background-color: var(--background-message-hover);
+}
+
+[class*="mentioned_"] {
+  background-color: var(--background-mentioned) !important;
+  border-left: 2px solid var(--omarchy-accent);
+}
+
+[class*="mentioned_"]:hover {
+  background-color: var(--background-mentioned-hover) !important;
+}
+
+[class*="mentioned_"]::before {
+  background-color: var(--omarchy-accent) !important;
+}
+
+.mention,
+[class*="mention_"] {
+  color: var(--omarchy-accent);
+  background-color: rgba(76, 201, 240, 0.16);
+  border-radius: 4px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.mention:hover,
+[class*="mention_"]:hover {
+  color: var(--omarchy-text-bright);
+  background-color: rgba(76, 201, 240, 0.28);
+}
+
+/* Active Channel Pills & Unread Indicators */
+[class*="modeSelected_"] [class*="link_"],
+[class*="modeSelected_"]:hover [class*="link_"] {
+  background-color: var(--background-modifier-selected);
+  box-shadow: inset 3px 0 0 var(--omarchy-accent);
+}
+
+[class*="modeSelected_"] [class*="name_"],
+[class*="modeSelected_"] [class*="icon_"] {
+  color: var(--omarchy-text-bright);
+}
+
+[class*="unread_"][class*="unreadRelevant_"],
+[class*="pill_"] span {
+  background-color: var(--omarchy-accent);
+}
+
+/* Code Blocks & Inline Code */
+[class*="markup_"] pre {
+  background-color: #07090d;
+  border: 1px solid var(--omarchy-border-normal);
+  border-radius: 8px;
+}
+
+[class*="markup_"] code,
+code.inline,
+.hljs {
+  background-color: #07090d;
+  color: var(--omarchy-text-normal);
+  border: 1px solid var(--omarchy-border-subtle);
+  border-radius: 5px;
+}
+
+[class*="markup_"] pre code,
+[class*="markup_"] pre .hljs {
+  border: none;
+  background-color: transparent;
+}
+
+.hljs-comment,
+.hljs-quote {
+  color: var(--omarchy-text-muted);
+}
+
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-subst {
+  color: var(--omarchy-ansi-magenta);
+}
+
+.hljs-string,
+.hljs-doctag,
+.hljs-regexp {
+  color: var(--omarchy-positive);
+}
+
+.hljs-number,
+.hljs-literal,
+.hljs-type,
+.hljs-built_in {
+  color: var(--omarchy-warning);
+}
+
+.hljs-title,
+.hljs-section,
+.hljs-function,
+.hljs-name {
+  color: var(--omarchy-accent);
+}
+
+.hljs-attr,
+.hljs-attribute,
+.hljs-variable,
+.hljs-template-variable {
+  color: var(--omarchy-ansi-cyan);
+}
+
+.hljs-deletion,
+.hljs-meta {
+  color: var(--omarchy-danger);
+}
+
+/* Chat Input Bar, Search Box & Form Controls */
+[class*="channelTextArea_"] [class*="scrollableContainer_"] {
+  background-color: var(--channeltextarea-background);
+  border: 1px solid var(--omarchy-border-normal);
+  border-radius: 10px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+[class*="channelTextArea_"] [class*="scrollableContainer_"]:focus-within {
+  border-color: var(--omarchy-accent);
+  box-shadow: 0 0 0 1px rgba(76, 201, 240, 0.35);
+}
+
+[class*="searchBar_"],
+[class*="inputDefault_"] {
+  background-color: var(--input-background);
+  border: 1px solid var(--omarchy-border-normal);
+  border-radius: 6px;
+  color: var(--omarchy-text-normal);
+}
+
+[class*="searchBar_"]:focus-within,
+[class*="inputDefault_"]:focus {
+  border-color: var(--omarchy-accent);
+}
+
+/* Brand Button Contrast */
+[class*="lookFilled_"][class*="colorBrand_"],
+[class*="lookFilled_"][class*="colorBrandNew_"] {
+  background-color: var(--omarchy-accent);
+  color: var(--omarchy-accent-text);
+}
+
+[class*="lookFilled_"][class*="colorBrand_"]:hover,
+[class*="lookFilled_"][class*="colorBrandNew_"]:hover {
+  background-color: var(--omarchy-accent-hover);
+  color: var(--omarchy-accent-text);
+}
+
+/* Floating Cards, Popouts, Context Menus & Modals */
+[class*="menu_"],
+[class*="userPopoutOuter_"],
+[class*="root_"][role="dialog"] {
+  background-color: var(--background-floating);
+  border: 1px solid var(--omarchy-border-normal);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
