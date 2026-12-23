@@ -1,0 +1,44 @@
+# Space Explorer — Starship Prompt
+# Minimal prompt mapped to the Space Explorer palette
+# Palette: Base (#0B0E14) | Border (#1E293B) | Muted (#94A3B8) |
+#          Foreground (#E2E8F0) | Accent (#4CC9F0) | Critical (#E63946)
+
+add_newline = true
+command_timeout = 200
+format = "$directory$git_branch$git_status$cmd_duration$character"
+
+[character]
+success_symbol = "[❯](bold #4CC9F0)"
+error_symbol = "[❯](dimmed #94A3B8)"
+
+[directory]
+style = "#94A3B8"
+truncation_length = 2
+truncation_symbol = "…/"
+repo_root_style = "bold #94A3B8"
+repo_root_format = "[$repo_root]($repo_root_style)[$path]($style)[$read_only]($read_only_style) "
+read_only = " 󰌾"
+read_only_style = "#E63946"
+
+[git_branch]
+format = "[$branch]($style) "
+style = "#E2E8F0"
+
+[git_status]
+format = '[$all_status$ahead_behind]($style)'
+style = "#E2E8F0"
+modified = "[●](#4CC9F0) "
+untracked = "[?](#4CC9F0) "
+deleted = "[×](#E63946) "
+conflicted = "[!](#E63946 bold) "
+staged = "[+](#E2E8F0) "
+renamed = "[»](#E2E8F0) "
+ahead = "[⇡${count}](#E2E8F0) "
+behind = "[⇣${count}](#94A3B8) "
+diverged = "[⇕⇡${ahead_count}⇣${behind_count}](#4CC9F0) "
+up_to_date = ""
+stashed = ""
+
+[cmd_duration]
+min_time = 2_000
+format = "[$duration](#94A3B8) "

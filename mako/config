@@ -1,0 +1,53 @@
+# Space Explorer — Mako Notification Theme
+# Surface (#141923), Base (#0B0E14), Foreground (#E2E8F0),
+# Border (#1E293B), Muted (#94A3B8), Accent (#4CC9F0 / #E63946)
+
+# Typography & Layout
+font=JetBrainsMono Nerd Font 10.5
+anchor=top-right
+layer=overlay
+width=360
+height=140
+margin=12
+padding=14,16
+max-visible=5
+sort=-time
+markup=1
+actions=1
+icons=1
+max-icon-size=40
+format=<b>%s</b>\n%b
+
+# Surface, Sharp Geometry & Primary Accent Border
+background-color=#141923EE
+text-color=#E2E8F0
+border-size=1
+border-color=#4CC9F0
+border-radius=0
+progress-color=over #4CC9F044
+
+# Sensible Timeouts
+default-timeout=5000
+ignore-timeout=0
+
+[urgency=low]
+background-color=#141923E6
+text-color=#94A3B8
+border-color=#1E293B
+border-size=1
+default-timeout=3500
+
+[urgency=normal]
+background-color=#141923EE
+text-color=#E2E8F0
+border-color=#4CC9F0
+border-size=1
+default-timeout=5000
+
+[urgency=high]
+background-color=#0B0E14F5
+text-color=#E2E8F0
+border-color=#E63946
+border-size=3
+default-timeout=0
+ignore-timeout=1
